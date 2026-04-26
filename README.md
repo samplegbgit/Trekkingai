@@ -1,0 +1,4 @@
+# TrekkingAI 
+
+Suggests trekking difficulty.
+
